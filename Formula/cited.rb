@@ -3,8 +3,8 @@ class Cited < Formula
 
   desc "CLI for the Cited GEO platform"
   homepage "https://youcited.com"
-  url "https://github.com/YouCited/cited-cli/archive/refs/tags/v0.8.2.tar.gz"
-  sha256 "b2577ff99abe119419c056f80f33d4d2acdb9d5b80579c6155900e3de8df1f15"
+  url "https://github.com/YouCited/cited-cli/archive/refs/tags/v0.8.3.tar.gz"
+  sha256 "7c4ed4ae4ed9825d85ba78b5b35e8e866a02966c0a1cd56e0c84b785e603e83f"
   license "Proprietary"
 
   depends_on "python@3.12"
@@ -25,8 +25,8 @@ class Cited < Formula
   end
 
   resource "cited-core" do
-    url "https://files.pythonhosted.org/packages/83/a5/e4bd15b8340629a1ac184f9d5e2688489a45ed39aada24f4525df40230ff/cited_core-0.8.2.tar.gz"
-    sha256 "d4ae6920198710a2f27abe563d327c2a1a420baabc75ede7ba7cc2fdf8afe96e"
+    url "https://files.pythonhosted.org/packages/e8/4c/50d90628e83a9d2d497c692a5bc58dab164038ca8562390263e489429f7d/cited_core-0.8.3.tar.gz"
+    sha256 "4cd38a516d3e3bddaf11cfce77949db6372cd8be9e039369b61ddf4e1b22a6e4"
   end
 
   resource "h11" do
