@@ -3,8 +3,8 @@ class Cited < Formula
 
   desc "CLI for the Cited GEO platform"
   homepage "https://youcited.com"
-  url "https://github.com/YouCited/cited-cli/archive/refs/tags/v0.8.5.tar.gz"
-  sha256 "b1bff39739bf5ffff0c870deece3d1ad21beffb1481a549b0e69f6884006f091"
+  url "https://github.com/YouCited/cited-cli/archive/refs/tags/v0.8.6.tar.gz"
+  sha256 "1f15ab3d5e07deede70b50b430ae2e1706aa019234bbfa898cd03f2a06d5c297"
   license "Proprietary"
 
   depends_on "python@3.12"
@@ -25,8 +25,8 @@ class Cited < Formula
   end
 
   resource "cited-core" do
-    url "https://files.pythonhosted.org/packages/09/98/c88989509811c52f16f13662804df06b0d29dced1f82edb4c81bef1342f7/cited_core-0.8.5.tar.gz"
-    sha256 "84713987a945764950ef0c7f7011e38b145466f2067695d5b62a49627e60d51b"
+    url "https://files.pythonhosted.org/packages/01/05/173fe082c37a7e72cbbfd21e3c648f61ed3eedb26b843ba5c4a4c4acafe5/cited_core-0.8.6.tar.gz"
+    sha256 "13923dd7f503e3193c2b1ace99f94af42216e0c0b1cbca717cf6f772b41deca5"
   end
 
   resource "h11" do
@@ -70,8 +70,8 @@ class Cited < Formula
   end
 
   resource "markdown-it-py" do
-    url "https://files.pythonhosted.org/packages/16/fc/cee2c45553c9a9bf77d8b0c391560c556d7ed756b1f0bb35eb5d48db09ea/markdown_it_py-4.3.0.tar.gz"
-    sha256 "91a58fa5b72c71a40cf7177250fd767480d7a2bb3ac426ccfb76fb90305fdaaa"
+    url "https://files.pythonhosted.org/packages/d6/42/7307c420a8571c10f5a10ecc9f5cccbb433093f4ba69e03f32efb09e05e6/markdown_it_py-4.4.0.tar.gz"
+    sha256 "fd3818d620986c906b06e15cd8d2013a55fe58c948ce1fe6f2ebf926145a0503"
   end
 
   resource "mdurl" do
